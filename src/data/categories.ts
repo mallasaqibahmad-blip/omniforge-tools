@@ -1,0 +1,98 @@
+import type { CategoryId, CategoryMeta } from '../types/tool';
+
+export const CATEGORIES: CategoryMeta[] = [
+  {
+    id: 'image-media',
+    name: 'Image, SVG & Media',
+    shortName: 'Image & Media',
+    description: 'Resize, convert, filter, compress, QR codes, barcodes, SVG & audio utilities.',
+    icon: 'Image',
+    accent: 'text-rose-600 dark:text-rose-400',
+    bgTint: 'bg-rose-500/10 border-rose-500/20',
+  },
+  {
+    id: 'text-writing',
+    name: 'Text & Writing',
+    shortName: 'Text Tools',
+    description: 'Case converters, line tools, extractors, readability, ciphers, diff & regex.',
+    icon: 'Type',
+    accent: 'text-indigo-600 dark:text-indigo-400',
+    bgTint: 'bg-indigo-500/10 border-indigo-500/20',
+  },
+  {
+    id: 'dev-code',
+    name: 'Developer & Data',
+    shortName: 'Dev & Code',
+    description: 'JSON, YAML, CSV, SQL, XML, Base64, JWT, Cron, CIDR & mock generators.',
+    icon: 'Code2',
+    accent: 'text-emerald-600 dark:text-emerald-400',
+    bgTint: 'bg-emerald-500/10 border-emerald-500/20',
+  },
+  {
+    id: 'security-crypto',
+    name: 'Security & Crypto',
+    shortName: 'Crypto & Hash',
+    description: 'SHA/MD5/HMAC hashes, AES-GCM, UUID/ULID/NanoID, passwords & validators.',
+    icon: 'ShieldCheck',
+    accent: 'text-amber-600 dark:text-amber-400',
+    bgTint: 'bg-amber-500/10 border-amber-500/20',
+  },
+  {
+    id: 'color-css',
+    name: 'Color, CSS & Design',
+    shortName: 'Color & CSS',
+    description: 'HEX/RGB/HSL/OKLCH, WCAG contrast, palettes, gradients, shadows & glassmorphism.',
+    icon: 'Palette',
+    accent: 'text-fuchsia-600 dark:text-fuchsia-400',
+    bgTint: 'bg-fuchsia-500/10 border-fuchsia-500/20',
+  },
+  {
+    id: 'unit-converters',
+    name: 'Unit & Base Converters',
+    shortName: 'Converters',
+    description: '500+ instant converters for length, mass, temp, data, speed, bases & more.',
+    icon: 'ArrowLeftRight',
+    accent: 'text-sky-600 dark:text-sky-400',
+    bgTint: 'bg-sky-500/10 border-sky-500/20',
+  },
+  {
+    id: 'math-science',
+    name: 'Math, Physics & Chem',
+    shortName: 'Math & Science',
+    description: 'Solvers, statistics, geometry, Ohm’s law, molar mass, resistors & optics.',
+    icon: 'Sigma',
+    accent: 'text-violet-600 dark:text-violet-400',
+    bgTint: 'bg-violet-500/10 border-violet-500/20',
+  },
+  {
+    id: 'finance-business',
+    name: 'Finance & Business',
+    shortName: 'Finance',
+    description: 'Compound interest, loans, ROI, CAGR, margins, VAT/tax & salary tools.',
+    icon: 'TrendingUp',
+    accent: 'text-teal-600 dark:text-teal-400',
+    bgTint: 'bg-teal-500/10 border-teal-500/20',
+  },
+  {
+    id: 'health-everyday',
+    name: 'Health & Everyday',
+    shortName: 'Health & Life',
+    description: 'BMI, BMR, TDEE, macros, heart zones, running pace, sleep & size guides.',
+    icon: 'HeartPulse',
+    accent: 'text-pink-600 dark:text-pink-400',
+    bgTint: 'bg-pink-500/10 border-pink-500/20',
+  },
+  {
+    id: 'date-time',
+    name: 'Date, Time & Timers',
+    shortName: 'Date & Time',
+    description: 'Unix timestamps, age, date math, timezones, Pomodoro, stopwatch & countdown.',
+    icon: 'Clock',
+    accent: 'text-orange-600 dark:text-orange-400',
+    bgTint: 'bg-orange-500/10 border-orange-500/20',
+  },
+];
+
+export const CATEGORY_MAP: Record<CategoryId, CategoryMeta> = Object.fromEntries(
+  CATEGORIES.map((c) => [c.id, c])
+) as Record<CategoryId, CategoryMeta>;
